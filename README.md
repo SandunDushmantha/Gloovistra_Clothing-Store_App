@@ -16,7 +16,7 @@ Backend: **Supabase** (PostgreSQL + Auth + Row Level Security). Local storage: *
 ## Tech stack
 React Native, Expo SDK 58, Expo Router, NativeWind (Tailwind), Zustand, Supabase (`@supabase/supabase-js`), AsyncStorage
 
-## Database (Supabase / PostgreSQL) - 5 tables
+## Database (Supabase)
 | Table | Purpose |
 |---|---|
 | `users` | Profile of every registered user (linked to Supabase Auth `auth.users`) |
